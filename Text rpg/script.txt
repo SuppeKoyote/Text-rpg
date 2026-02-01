@@ -1,0 +1,25 @@
+Du wachst auf dem Boden eines Walds auf...
+Alles ist verschwommen...
+Du siehst ein alten Mann neben dir stehen...
+
+Alter Mann: Was ist dein Name?
+%
+Alter Mann: Schön dich kennen zu lernen
+Alter Mann: Wie bist du hier hingekommen? Hier sollt eigentliche keiner sein
+Ich: Was meinst du wo bin ich?
+Alter Mann: Du bist im vergessenen Wald Silvarûn.
+Ich: Warum kenn ich denn noch nicht?
+Alter Mann: Weil noch niemand leben von hier zurückgekommen ist.
+Ich: Was? Warum.
+Alter Mann: Hier leben tausende Monster die versuchen dich zu jagen.
+Ich: wie komme ich von hier weg?
+Alter Mann: Du musst den Namenlosen unter den Wurzel beim Baum des Alten besiegen.
+Ich: Was? Wer ist das und wie?
+Alter Mann: Wenn man ihn besiegt ehältst du einen Wunsche, der dich hier raus holen kann.
+Ich: Ok wie besiege ich ihn?
+Alter Mann: Ohne Ausrüstung ist es unmöglich. Ich kann dir mein letztes Schwert geben.
+Ich: Ok danke, wo finde ich den Namenlosen?
+Ich: Hallo? wo bist du hin...?
+Ich: Hallo....
+%
+Ferne Stimme: Deine Reise beginnt hier...
